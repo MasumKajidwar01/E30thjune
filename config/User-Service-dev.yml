@@ -1,1 +1,15 @@
+spring:
+  application:
+    name: user-service
 
+  datasource:
+    url: jdbc:mysql://localhost:3306/test   # changed from mysql → localhost
+    username: root
+    password: Masum
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
